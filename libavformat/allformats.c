@@ -185,6 +185,8 @@ extern const FFInputFormat  ff_fsb_demuxer;
 extern const FFInputFormat  ff_fwse_demuxer;
 extern const FFInputFormat  ff_g722_demuxer;
 extern const FFOutputFormat ff_g722_muxer;
+extern const FFInputFormat  ff_cvsd_demuxer;
+extern const FFOutputFormat ff_cvsd_muxer;
 extern const FFInputFormat  ff_g723_1_demuxer;
 extern const FFOutputFormat ff_g723_1_muxer;
 extern const FFInputFormat  ff_g726_demuxer;

@@ -3540,6 +3540,13 @@ static const AVCodecDescriptor codec_descriptors[] = {
         .props     = AV_CODEC_PROP_INTRA_ONLY | AV_CODEC_PROP_LOSSLESS,
     },
     {
+        .id        = AV_CODEC_ID_CVSD,
+        .type      = AVMEDIA_TYPE_AUDIO,
+        .name      = "cvsd",
+        .long_name = NULL_IF_CONFIG_SMALL("Continuously Variable Slope Delta modulation"),
+        .props     = AV_CODEC_PROP_LOSSY,
+    },
+    {
         .id        = AV_CODEC_ID_QOA,
         .type      = AVMEDIA_TYPE_AUDIO,
         .name      = "qoa",

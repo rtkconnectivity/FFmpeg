@@ -212,6 +212,19 @@ const FFOutputFormat ff_dfpwm_muxer = {
 };
 #endif
 
+
+#if CONFIG_CVSD_MUXER
+const FFOutputFormat ff_cvsd_muxer = {
+    .p.name            = "cvsd",
+    .p.long_name       = NULL_IF_CONFIG_SMALL("raw CVSD"),
+    .p.extensions      = "cvsd",
+    .p.audio_codec     = AV_CODEC_ID_CVSD,
+    .p.video_codec     = AV_CODEC_ID_NONE,
+    .init              = force_one_stream,
+    .write_packet      = ff_raw_write_packet,
+    .p.flags           = AVFMT_NOTIMESTAMPS,
+};
+#endif
 #if CONFIG_DIRAC_MUXER
 const FFOutputFormat ff_dirac_muxer = {
     .p.name            = "dirac",

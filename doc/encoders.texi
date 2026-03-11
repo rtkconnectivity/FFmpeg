@@ -25,6 +25,18 @@ enabled encoders.
 A description of some of the currently available audio encoders
 follows.
 
+@section cvsd
+
+Continuously Variable Slope Delta modulation (CVSD) encoder.
+
+This encoder currently supports mono audio only and encodes 16-bit signed PCM
+(@code{s16}) to an 8-bit CVSD bytestream (one output byte per input sample).
+
+Example:
+@example
+ffmpeg -i input.wav -c:a cvsd -ac 1 -ar 8000 output.wav
+@end example
+
 @anchor{aacenc}
 @section aac
 

@@ -254,6 +254,18 @@ BOXX files.
 A description of some of the currently available audio decoders
 follows.
 
+@section cvsd
+
+Continuously Variable Slope Delta modulation (CVSD) decoder.
+
+This decoder currently supports mono audio only and decodes an 8-bit CVSD
+bytestream to 16-bit signed PCM (@code{s16}).
+
+Example:
+@example
+ffmpeg -i input.wav -c:a cvsd -f wav -ac 1 -ar 8000 output.wav
+@end example
+
 @section ac3
 
 AC-3 audio decoder.
